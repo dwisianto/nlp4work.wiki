@@ -1,2 +1,2 @@
 - home
-- etc - [vsc](etc\vsc_settings) - [s3comment](etc\s3comment)
+- etc - [vsc](etc/vsc_settings) - [s3comment](etc/s3comment)
