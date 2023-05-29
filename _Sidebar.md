@@ -1,2 +1,2 @@
 - home
-- etc - [vsc](etc_vsc) - [s3_init](etc_n4wk)
+- etc - [vsc](etc_vsc) - [s3_init](etc_n4wk) - [s3 comment](etc-s3comment)
