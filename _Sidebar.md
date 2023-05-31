@@ -1,2 +1,4 @@
 - home
 - etc - [vsc](etc_vsc) - [s3_init](etc_n4wk) - [s3 comment](etc-s3comment)
+- vec - [fasttext](vec_fasttext) - [gensim](vec_gensim)
+- acd - [nvidia](acd_nvidia) - [torch](acd_torch) - [tensorflow](acd_tensorflow) - [keras](acd_keras)
