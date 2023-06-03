@@ -5,3 +5,8 @@
 - https://fasttext.cc/
 ```
 ```
+- https://github.com/epfml/sent2vec
+- https://github.com/ryankiros/skip-thoughts
+- https://github.com/apcode/tensorflow_fasttext
+- https://github.com/ArtistScript/FastTextRank
+- https://github.com/plasticityai/magnitude
