@@ -4,3 +4,6 @@
 - brew install openblas
 brew install lapack
 ```
+- https://bitbucket.org/shihaoji/wordrank/src/master/
+- https://bitbucket.org/shihaoji/wordrank/src/master/
+- doc2sent2vec
