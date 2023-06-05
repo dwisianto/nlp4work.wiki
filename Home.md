@@ -8,3 +8,4 @@ Welcome to the nlp4work wiki!
 - [Crossminds](https://crossminds.ai/) 
 - [Connected Papers](https://www.connectedpapers.com/)
 - https://github.com/MaartenGr/BERTopic
+- https://github.com/MIND-Lab/OCTIS
