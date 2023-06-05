@@ -1,4 +1,5 @@
 - home
 - etc - [vsc](etc_vsc) - [jupy](etc_jupy) - [git](etc_git) - [s3_init](etc_n4wk) - [s3 comment](etc-s3comment)
 - vec - [fasttext](vec_fasttext) - [gensim](vec_gensim)
+- ml  - [numpy](ml_numpy) - [scipy](ml_scipy) - [sklearn](ml_sklearn)
 - acd - [nvidia](acd_nvidia) - [torch](acd_torch) - [tensorflow](acd_tensorflow) - [keras](acd_keras)
