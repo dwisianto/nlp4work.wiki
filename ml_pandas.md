@@ -1,6 +1,7 @@
-###
+### Ngram
 
 https://stackoverflow.com/questions/72810210/how-to-group-by-and-get-most-frequent-ngram
+https://albertauyeung.github.io/2018/06/03/generating-ngrams.html/
 
 ### DataFrame two columns and cross-validate
 
