@@ -9,5 +9,7 @@ Welcome to the nlp4work wiki!
 - [Connected Papers](https://www.connectedpapers.com/)
 - https://github.com/MaartenGr/BERTopic
 - https://github.com/MIND-Lab/OCTIS
+- https://access.redhat.com/sites/default/files/attachments/rh_yum_cheatsheet_1214_jcs_print-1.pdf
 
+# Sequence Modeling
 - fairseq [04](https://github.com/facebookresearch/fairseq/releases/tag/v0.4.0)
