@@ -1,5 +1,5 @@
 - home - [home](Home.md)
-- ml  - [numpy](ml_numpy) - [scipy](ml_scipy) - [pandas](ml_pandas) [sklearn](ml_sklearn)
+- ml  - [numpy](ml_numpy) - [scipy](ml_scipy) - [pandas](ml_pandas) - [sklearn](ml_sklearn)
 - vec - [word2vec](vec_word2vec) [fasttext](vec_fasttext) - [gensim](vec_gensim)
 - seq 
 - etc 
