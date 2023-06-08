@@ -9,3 +9,5 @@ Welcome to the nlp4work wiki!
 - [Connected Papers](https://www.connectedpapers.com/)
 - https://github.com/MaartenGr/BERTopic
 - https://github.com/MIND-Lab/OCTIS
+
+- fairseq [04](https://github.com/facebookresearch/fairseq/releases/tag/v0.4.0)
