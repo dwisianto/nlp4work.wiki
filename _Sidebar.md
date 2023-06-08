@@ -1,5 +1,11 @@
-- home
-- etc - [vsc](etc_vsc) - [jupy](etc_jupy) - [git](etc_git) - [s3_init](etc_n4wk) - [s3 comment](etc-s3comment)
-- vec - [fasttext](vec_fasttext) - [gensim](vec_gensim)
-- ml  - [numpy](ml_numpy) - [scipy](ml_scipy) - [sklearn](ml_sklearn)
-- acd - [nvidia](acd_nvidia) - [torch](acd_torch) - [tensorflow](acd_tensorflow) - [keras](acd_keras)
+- home - [home](Home.md)
+- ml  - [numpy](ml_numpy) - [scipy](ml_scipy) - [pandas](ml_pandas) [sklearn](ml_sklearn)
+- vec - [word2vec](vec_word2vec) [fasttext](vec_fasttext) - [gensim](vec_gensim)
+- seq 
+- etc 
+  - [vsc](etc_vsc) - [settings](etc_vsc_settings)
+  - [git](etc_git) - [routines](etc_git_routines)
+  - [pytest](etc_pytest)
+  - acd - [nvidia](acd_nvidia) - [torch](acd_torch) - [tensorflow](acd_tensorflow) - [keras](acd_keras) 
+  - jupy - [jupy](etc_jupy)
+  - [n4wk](etc_n4wk) 
