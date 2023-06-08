@@ -1,3 +1,10 @@
+
+- map-apply-applymap
+
+### map-apply-applymap
+
+
+
 ### Ngram
 
 https://stackoverflow.com/questions/72810210/how-to-group-by-and-get-most-frequent-ngram
