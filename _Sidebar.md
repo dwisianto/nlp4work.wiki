@@ -8,4 +8,5 @@
   - [pytest](etc_pytest)
   - acd - [nvidia](acd_nvidia) - [torch](acd_torch) - [tensorflow](acd_tensorflow) - [keras](acd_keras) 
   - jupy - [jupy](etc_jupy)
+  - flask - [hello](flask_hello) 
   - [n4wk](etc_n4wk) 
