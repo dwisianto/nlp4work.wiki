@@ -16,16 +16,6 @@ Welcome to the nlp4work wiki!
 # Sequence Modeling
 - fairseq [04](https://github.com/facebookresearch/fairseq/releases/tag/v0.4.0)
 
-# Flask
-
-- https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world
-
-- https://github.com/dpgaspar/Flask-AppBuilder
-- https://github.com/lingthio/Flask-User
-- https://github.com/RafaelMiquelino/dash-flask-login
-- https://github.com/melihcolpan/flask-restful-login
-- https://github.com/okomarov/dash_on_flask
-- https://github.com/nuvic/flask_for_startups
 
 ## Pytest
 
