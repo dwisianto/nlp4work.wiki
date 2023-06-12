@@ -18,6 +18,8 @@ Welcome to the nlp4work wiki!
 
 # Flask
 
+- https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world
+
 - https://github.com/dpgaspar/Flask-AppBuilder
 - https://github.com/lingthio/Flask-User
 - https://github.com/RafaelMiquelino/dash-flask-login
