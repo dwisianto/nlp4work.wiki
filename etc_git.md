@@ -1,8 +1,17 @@
 
-### Orphan Branch
+
+### Clone Single Branch
 
 ```
+git clone <origin-repo> --branch <origin-branch> --single-branch <sandbox-name>
+```
 
+### Orphan Branch
+
+Note that using git switch --orphan <branch name> automatically removes ALL files from the working tree.
+
+```
+git switch --orphan
 ```
 
 ### Setup Upstream
