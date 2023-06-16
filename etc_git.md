@@ -14,3 +14,9 @@
 
 # Routines
 
+### Remove pycache
+
+- https://stackoverflow.com/questions/28991015/python3-project-remove-pycache-folders-and-pyc-files
+```
+find . | grep -E "(/__pycache__$|\.pyc$|\.pyo$)" | xargs rm -rf
+```
