@@ -1,5 +1,6 @@
 Welcome to the nlp4work wiki!
 
+
 - Vision:
 
 - https://mattmahoney.net/dc/textdata.html
@@ -15,6 +16,20 @@ Welcome to the nlp4work wiki!
 
 # Sequence Modeling
 - fairseq [04](https://github.com/facebookresearch/fairseq/releases/tag/v0.4.0)
+
+
+# Word Sense Disambiguation
+
+-  herminewong.xyzherminewong.xyz 
+- https://github.com/alvations/pywsd
+- https://github.com/roccotrip/wsd_games_emb
+- https://github.com/roccotrip/wsd_games_emb
+
+- https://github.com/letuananh/lelesk
+
+- https://github.com/domerin0/neural-sentiment
+- https://github.com/lalchand-pandia/Word-Sense-Disambiguation-by-learning-long-term-dependencies
+- http://ai.stanford.edu/~amaas/data/sentiment/
 
 
 ## Pytest
