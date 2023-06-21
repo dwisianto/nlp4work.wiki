@@ -1,4 +1,5 @@
-- home - [home](Home.md)
+- home - [home](Home) 
+- data - [txt](data_txt) - [wsd](data_wsd)
 - ml  - [numpy](ml_numpy) - [scipy](ml_scipy) - [pandas](ml_pandas) - [sklearn](ml_sklearn)
 - vec - [word2vec](vec_word2vec) [fasttext](vec_fasttext) - [gensim](vec_gensim)
 - seq 
