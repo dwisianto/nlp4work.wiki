@@ -6,7 +6,15 @@ python scripts/extend_sensekeys.py -sup_sv_path data/vectors/sc_uwa10-sp-wsd.alb
 python scripts/embed_glosses.py -nlm_id albert-xxlarge-v2 -sense_level sensekey -weights_path data/weights/lmms-sp-wsd.albert-xxlarge-v2.weights.txt -layer_op ws -out_path data/vectors/glosses-sp-wsd.albert-xxlarge-v2.vectors.txt
 python scripts/embed_glosses.py -v1_path data/vectors/sc_uwa10-extended-sp-wsd.albert-xxlarge-v2.vectors.txt -v2_path data/vectors/glosses-sp-wsd.albert-xxlarge-v2.vectors.txt -out_path data/vectors/lmms-sp-wsd.albert-xxlarge-v2.vectors.txt
 
-# 
-# http://lcl.uniroma1.it/wsdeval/training-data
+
+## Trainint Data
 
 ```
+http://lcl.uniroma1.it/wsdeval/training-data
+```
+
+### Step1
+
+### Step2
+### Step3
+### Step4
