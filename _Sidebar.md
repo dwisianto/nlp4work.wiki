@@ -8,7 +8,7 @@
   - [vsc](etc_vsc) - [settings](etc_vsc_settings)
   - [git](etc_git) - [routines](etc_git_routines)
   - [pytest](etc_pytest)
-  - acd - [nvidia](acd_nvidia) - [torch](acd_torch) - [tensorflow](acd_tensorflow) - [keras](acd_keras) 
+  - acd - [env](acd_env) - [nvidia](acd_nvidia) - [torch](acd_torch) - [tensorflow](acd_tensorflow) - [keras](acd_keras) 
   - jupy - [jupy](etc_jupy)
   - flask - [hello](flask_hello) 
   - [n4wk](etc_n4wk) 
