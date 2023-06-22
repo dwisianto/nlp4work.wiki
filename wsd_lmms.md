@@ -2,6 +2,13 @@
 - https://github.com/danlou/LMMS
 - https://github.com/danlou/LMMS/tree/LMMS_ACL19
 
+# LMMS19
+
+- https://storage.googleapis.com/bert_models/2018_10_18/cased_L-24_H-1024_A-16.zip
+-
+
+# LMMS
+
 ```
 python scripts/embed_annotations.py -nlm_id albert-xxlarge-v2 -sense_level sensekey -dataset semcor_uwa10 -weights_path data/weights/lmms-sp-wsd.albert-xxlarge-v2.weights.txt -layer_op ws -out_path data/vectors/sc_uwa10-sp-wsd.albert-xxlarge-v2.vectors.txt
 python scripts/extend_sensekeys.py -sup_sv_path data/vectors/sc_uwa10-sp-wsd.albert-xxlarge-v2.vectors.txt -ext_mode lexname -out_path data/vectors/sc_uwa10-extended-sp-wsd.albert-xxlarge-v2.vectors.txt
