@@ -4,8 +4,9 @@
 
 - nvidia
 - /sbin/lspci
-- nvidia-smi
-- 
+- version
+  -  nvcc --version
+  - nvidia-smi
 
 ## CUDA
 
