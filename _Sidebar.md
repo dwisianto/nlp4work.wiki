@@ -3,6 +3,7 @@
 - ml  - [numpy](ml_numpy) - [scipy](ml_scipy) - [pandas](ml_pandas) - [sklearn](ml_sklearn)
 - vec - [word2vec](vec_word2vec) [fasttext](vec_fasttext) - [gensim](vec_gensim)
 - seq 
+- wsd - [bert](wsd_bert) - [lmms](wsd_lmms)
 - etc 
   - [vsc](etc_vsc) - [settings](etc_vsc_settings)
   - [git](etc_git) - [routines](etc_git_routines)
