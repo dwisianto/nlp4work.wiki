@@ -1,5 +1,7 @@
-
+- http://lcl.uniroma1.it/wsdeval/
+- https://sapienzanlp.github.io/xl-wsd/
 - http://lcl.uniroma1.it/wsdeval/systems
+
 ```
 Alessandro Raganato, Jose Camacho-Collados and Roberto Navigli.
 [Word Sense Disambiguation: A Unified Evaluation Framework and Empirical Comparison.](http://lcl.uniroma1.it/wsdeval/data/EACL17_WSD_EvaluationFramework.pdf)
