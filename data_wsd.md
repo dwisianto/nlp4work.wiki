@@ -11,6 +11,7 @@ Proceedings of EACL 2017, Valencia, Spain
 # xl-wsd
 
 - https://sapienzanlp.github.io/xl-wsd/
+- https://github.com/SapienzaNLP/xl-wsd-code
 
 ```
 @inproceedings{pasini-etal-xl-wsd-2021,
