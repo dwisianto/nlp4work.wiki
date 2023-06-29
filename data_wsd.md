@@ -21,3 +21,15 @@ Proceedings of EACL 2017, Valencia, Spain
   year={2021}
 }
 ```
+
+
+Download and install WordNet. In case you do not want to move WordNet to the /opt/ directory, then set the WORDNET_PATH variable in src/datasets/__init__.py to the full path of your WordNet-3.0 directory.
+
+```
+cd /tmp
+wget http://wordnetcode.princeton.edu/3.0/WordNet-3.0.tar.gz
+tar xvzf WordNet-3.0.tar.gz
+sudo mv WordNet-3.0 /opt/
+rm WordNet-3.0.tar.gz
+```
+
