@@ -12,6 +12,7 @@ Proceedings of EACL 2017, Valencia, Spain
 
 - https://sapienzanlp.github.io/xl-wsd/
 - https://github.com/SapienzaNLP/xl-wsd-code
+- [17609-Article Text-21103-1-2-20210518.pdf](https://github.com/dwisianto/nlp4work/files/11911322/17609-Article.Text-21103-1-2-20210518.pdf)
 
 ```
 @inproceedings{pasini-etal-xl-wsd-2021,
