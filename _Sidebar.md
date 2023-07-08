@@ -10,5 +10,5 @@
   - [pytest](etc_pytest)
   - acd - [env](acd_env) - [nvidia](acd_nvidia) - [torch](acd_torch) - [tensorflow](acd_tensorflow) - [keras](acd_keras) 
   - jupy - [jupy](etc_jupy)
-  - flask - [hello](flask_hello) 
+  - flask - [hello](flask_hello) - [pytest](flask_pytest)
   - [n4wk](etc_n4wk) 
