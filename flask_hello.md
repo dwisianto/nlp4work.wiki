@@ -6,11 +6,12 @@
   - https://overiq.com/flask-101/contexts-in-flask/
 
 - Examples
+  - https://github.com/okomarov/dash_on_flask
+  - https://github.com/tzelleke/flask-dash-app
   - https://github.com/dpgaspar/Flask-AppBuilder
   - https://github.com/lingthio/Flask-User
   - https://github.com/RafaelMiquelino/dash-flask-login
-  - https://github.com/melihcolpan/flask-restful-login
-  - https://github.com/okomarov/dash_on_flask
+  - https://github.com/melihcolpan/flask-restful-login  
   - https://github.com/nuvic/flask_for_startups
 
 # Flask Tutorial
