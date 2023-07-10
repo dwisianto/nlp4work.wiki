@@ -1,6 +1,7 @@
 # Flask
 
-
+- Web
+  - https://lovelace.oulu.fi/ohjelmoitava-web/ohjelmoitava-web/
 
 - flask context
   - https://overiq.com/flask-101/contexts-in-flask/
