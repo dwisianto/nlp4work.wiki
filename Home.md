@@ -19,7 +19,3 @@ Welcome to the nlp4work wiki!
 
 
 
-
-## Pytest
-
-- https://github.com/pytest-dev/pytest-flask
