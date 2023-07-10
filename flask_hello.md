@@ -1,5 +1,6 @@
 # Flask
 
+- Flask Application Factory: https://dev.to/bredmond1019/flask-application-factory-1j81
 - Web
   - https://lovelace.oulu.fi/ohjelmoitava-web/ohjelmoitava-web/
 
