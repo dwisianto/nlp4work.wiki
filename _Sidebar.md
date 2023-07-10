@@ -1,8 +1,8 @@
-- home - [home](Home) 
+- home - [home](Home) - [trends](home_trends)
 - data - [txt](data_txt) - [wsd](data_wsd)
 - ml  - [numpy](ml_numpy) - [scipy](ml_scipy) - [pandas](ml_pandas) - [sklearn](ml_sklearn)
 - vec - [word2vec](vec_word2vec) [fasttext](vec_fasttext) - [gensim](vec_gensim)
-- seq 
+- seq - [seq_model](seq_model)
 - wsd - [survey](wsd_survey) - [eval](wsd_eval_framework) - [eval_xl](wsd_eval_framework_xl) - [pywsd](wsd_pywsd) - [bert](wsd_bert) - [lmms](wsd_lmms)
 - etc 
   - [vsc](etc_vsc) - [settings](etc_vsc_settings)
