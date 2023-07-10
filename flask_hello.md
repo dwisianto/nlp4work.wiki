@@ -16,6 +16,11 @@
   - https://github.com/melihcolpan/flask-restful-login  
   - https://github.com/nuvic/flask_for_startups
 
+
+# MegaTutorialLegacy
+
+  - https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-vii-unit-testing-legacy
+
 # Flask Tutorial
 
 - [f01_hello_world](https://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-i-hello-world)
