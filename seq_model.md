@@ -14,8 +14,10 @@
 
 ## Logistic Regression
 
+- BFGS, Nelder-Mead, Least-Square
 - https://stackoverflow.com/questions/39421041/estimating-logistic-regression-using-bfgs-optimization-algorithm
-- https://stackoverflow.com/questions/39421041/estimating-logistic-regression-using-bfgs-optimization-algorithm
+- https://stackoverflow.com/questions/21106134/numpy-pure-functions-for-performance-caching/21106536#21106536
+
 ```
 import numpy as np
 from scipy.optimize import minimize
