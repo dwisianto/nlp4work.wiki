@@ -4,14 +4,32 @@
 - Nocedal & Wright's Numerical Optimization Chapter 3, 5 & 8
 - https://epubs.siam.org/doi/abs/10.1137/0916069
 
+
+
 # BFGS
 
 - [NonConvex](https://github.com/yrlu/non-convex/blob/master/non-convex.py)
 - [PyTorch-LBFGS](https://github.com/hjmshi/PyTorch-LBFGS)
+- Nelder-Mead
 
 ## Logistic Regression
 
 - https://stackoverflow.com/questions/39421041/estimating-logistic-regression-using-bfgs-optimization-algorithm
+- https://stackoverflow.com/questions/39421041/estimating-logistic-regression-using-bfgs-optimization-algorithm
+```
+import numpy as np
+from scipy.optimize import minimize
+from patsy import dmatrices
+
+from urllib.request import urlretrieve
+url = 'http://www.ats.ucla.edu/stat/data/binary.csv'
+urlretrieve(url, './admit_rate.csv')
+data = pd.read_csv('./admit_rate.csv')
+
+y, x = dmatrices('admit ~ gre + gpa + C(rank)', data, return_type = 'dataframe')
+y = np.array(y, dtype=np.float64)
+x = np.array(x, dtype=np.float64)
+```
 
 # CRF
 
