@@ -16,6 +16,8 @@
   - https://github.com/melihcolpan/flask-restful-login  
   - https://github.com/nuvic/flask_for_startups
 
+- airflow
+  https://stackoverflow.com/questions/63991364/can-i-have-a-front-end-on-airflow
 
 # MegaTutorialLegacy
 
