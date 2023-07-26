@@ -2,6 +2,7 @@
 # Numerical Optimization
 
 - Nocedal & Wright's Numerical Optimization Chapter 3, 5 & 8
+- https://epubs.siam.org/doi/abs/10.1137/0916069
 
 # BFGS
 
