@@ -9,6 +9,10 @@
 - [NonConvex](https://github.com/yrlu/non-convex/blob/master/non-convex.py)
 - [PyTorch-LBFGS](https://github.com/hjmshi/PyTorch-LBFGS)
 
+## Logistic Regression
+
+- https://stackoverflow.com/questions/39421041/estimating-logistic-regression-using-bfgs-optimization-algorithm
+
 # CRF
 
 - CRFSuite - 
