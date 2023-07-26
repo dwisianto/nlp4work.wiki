@@ -1,4 +1,7 @@
 
+# Numerical Optimization
+
+- Nocedal & Wright's Numerical Optimization Chapter 3, 5 & 8
 
 # BFGS
 
