@@ -6,13 +6,13 @@
 
 # BFGS
 
-- 
+- [NonConvex](https://github.com/yrlu/non-convex/blob/master/non-convex.py)
+- [PyTorch-LBFGS](https://github.com/hjmshi/PyTorch-LBFGS)
 
 # CRF
 
 - CRFSuite - 
 - BFGS
 - https://github.com/chokkan/liblbfgs
-- https://github.com/yrlu/non-convex/blob/master/non-convex.py
 
 # NLTK
