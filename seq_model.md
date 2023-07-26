@@ -38,6 +38,7 @@ x = np.array(x, dtype=np.float64)
 - CRFSuite - 
 - BFGS
 - https://github.com/chokkan/liblbfgs
+- http://acepor.github.io/2017/03/06/CRF-Python/
 
 # CRF feature
 - https://stackoverflow.com/questions/58736548/how-to-use-word-embedding-as-features-for-crf-sklearn-crfsuite-model-training
