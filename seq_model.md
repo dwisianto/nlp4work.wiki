@@ -39,4 +39,8 @@ x = np.array(x, dtype=np.float64)
 - BFGS
 - https://github.com/chokkan/liblbfgs
 
+# CRF feature
+- https://stackoverflow.com/questions/58736548/how-to-use-word-embedding-as-features-for-crf-sklearn-crfsuite-model-training
+
 # NLTK
+
