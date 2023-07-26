@@ -41,6 +41,8 @@ x = np.array(x, dtype=np.float64)
 - http://acepor.github.io/2017/03/06/CRF-Python/
 
 # CRF feature
+
+- https://github.com/rezkaaufar/indonesian-pos-tag/tree/master
 - https://stackoverflow.com/questions/58736548/how-to-use-word-embedding-as-features-for-crf-sklearn-crfsuite-model-training
 
 # NLTK
