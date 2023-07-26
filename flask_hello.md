@@ -1,11 +1,13 @@
 # Flask
 
-- Flask Application Factory: https://dev.to/bredmond1019/flask-application-factory-1j81
 - Web
   - https://lovelace.oulu.fi/ohjelmoitava-web/ohjelmoitava-web/
 
 - flask context
   - https://overiq.com/flask-101/contexts-in-flask/
+- Etc 
+  - Flask Application Factory: https://dev.to/bredmond1019/flask-application-factory-1j81
+  - Flask App Builder https://github.com/dpgaspar/Flask-AppBuilder
 
 - Examples
   - https://github.com/okomarov/dash_on_flask
