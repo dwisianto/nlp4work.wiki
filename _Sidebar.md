@@ -11,4 +11,7 @@
   - acd - [env](acd_env) - [nvidia](acd_nvidia) - [torch](acd_torch) - [tensorflow](acd_tensorflow) - [keras](acd_keras) 
   - jupy - [jupy](etc_jupy)
   - flask - [hello](flask_hello) - [pytest](flask_pytest)
-  - [n4wk](etc_n4wk) 
+  - airflow [flask_airflow](https://stackoverflow.com/questions/60055151/how-to-trigger-an-airflow-dag-run-from-within-a-python-script)
+  - 
+[n4wk](etc_n4wk) 
+  - 
