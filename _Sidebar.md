@@ -1,6 +1,6 @@
 - home - [home](Home) - [trends](home_trends)
 - data - [txt](data_txt) - [wsd](data_wsd)
-- database - [postgres](db_postgres)
+- database - [sqlite](db_sqlite)- [postgres](db_postgres)
 - ml  - [numpy](ml_numpy) - [scipy](ml_scipy) - [pandas](ml_pandas) - [sklearn](ml_sklearn)
 - vec - [word2vec](vec_word2vec) [fasttext](vec_fasttext) - [gensim](vec_gensim)
 - seq - [seq_model](seq_model)
