@@ -13,6 +13,6 @@
   - jupy - [jupy](etc_jupy)
   - flask - [hello](flask_hello) - [pytest](flask_pytest)
   - airflow [flask_airflow](https://stackoverflow.com/questions/60055151/how-to-trigger-an-airflow-dag-run-from-within-a-python-script)
-  - 
-[n4wk](etc_n4wk) 
-  - 
+  -  
+- aws
+  - [rds](https://www.youtube.com/watch?v=J4krWr3CoUo)
