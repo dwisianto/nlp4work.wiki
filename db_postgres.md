@@ -3,6 +3,7 @@
 - brew update
 - brew services list
 - brew doctor
+- brew install pgadmin4
 
 Installation 
 
