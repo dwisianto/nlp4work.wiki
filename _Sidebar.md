@@ -15,4 +15,5 @@
   - airflow [flask_airflow](https://stackoverflow.com/questions/60055151/how-to-trigger-an-airflow-dag-run-from-within-a-python-script)
   - vncserver
 - aws
+  - [rds](aws_rds)
   - [rds](https://www.youtube.com/watch?v=J4krWr3CoUo)
