@@ -1,5 +1,13 @@
 # Quick Start
 
+
+## Username and Password
+
+- https://stackoverflow.com/questions/23769579/default-password-for-my-user-in-postgresql
+- >> psql postgres
+- postgres=# \du
+
+
 ## Installtion
 
 - brew update
