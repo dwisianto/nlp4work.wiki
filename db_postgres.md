@@ -39,3 +39,9 @@
 
 - brew install pgadmin4
 - 
+
+
+
+## SSL and DBeaver
+
+- https://www.linkedin.com/pulse/set-up-ssl-connections-aws-aurora-postgresql-jinqiang-tian
