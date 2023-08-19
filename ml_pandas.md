@@ -1,5 +1,6 @@
 
 - map-apply-applymap
+- https://favtutor.com/blogs/pandas-unique-values-in-column
 
 ### map-apply-applymap
 
