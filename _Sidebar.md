@@ -13,6 +13,7 @@
   - jupy - [jupy](etc_jupy)
   - flask - [hello](flask_hello) - [pytest](flask_pytest)
   - airflow [flask_airflow](https://stackoverflow.com/questions/60055151/how-to-trigger-an-airflow-dag-run-from-within-a-python-script)
+  - [airflow pytest](af_pytest)
   - vncserver
 - aws
   - [rds](aws_rds)
