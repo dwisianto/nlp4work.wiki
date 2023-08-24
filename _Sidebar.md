@@ -9,7 +9,7 @@
   - [vsc](etc_vsc) - [settings](etc_vsc_settings)
   - [git](etc_git) - [routines](etc_git_routines)
   - [pytest](etc_pytest)
-  - acd - [env](acd_env) - [nvidia](acd_nvidia) - [torch](acd_torch) - [tensorflow](acd_tensorflow) - [keras](acd_keras) 
+  - acd - [pypi](acd_pypi) - [env](acd_env) - [nvidia](acd_nvidia) - [torch](acd_torch) - [tensorflow](acd_tensorflow) - [keras](acd_keras) 
   - jupy - [jupy](etc_jupy)
   - flask - [hello](flask_hello) - [pytest](flask_pytest)
   - airflow [flask_airflow](https://stackoverflow.com/questions/60055151/how-to-trigger-an-airflow-dag-run-from-within-a-python-script)
