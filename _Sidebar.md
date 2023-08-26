@@ -5,7 +5,7 @@
 - vec - [word2vec](vec_word2vec) [fasttext](vec_fasttext) - [gensim](vec_gensim)
 - seq - [seq_model](seq_model)
 - wsd - [survey](wsd_survey) - [eval](wsd_eval_framework) - [eval_xl](wsd_eval_framework_xl) - [pywsd](wsd_pywsd) - [bert](wsd_bert) - [lmms](wsd_lmms)
-- ner - [ner_survey](ner_survey)
+- nltk - [nltk_chunker](nltk_chunker)[ner_survey](ner_survey) 
 - etc 
   - [vsc](etc_vsc) - [settings](etc_vsc_settings)
   - [git](etc_git) - [routines](etc_git_routines)
