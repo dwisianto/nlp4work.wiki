@@ -12,7 +12,8 @@
 
 ## Logging
 
-- edit the run configuration, in the additional parameter
+- https://youtrack.jetbrains.com/issue/PY-48743
+- edit the run configuration, in the additional arguments
   - --log-cli-level=10 
 - create pytest.ini in the working directory
 ```
