@@ -13,7 +13,7 @@
   - [pytest](etc_pytest)
   - acd - [pypi](acd_pypi) - [env](acd_env) - [nvidia](acd_nvidia) - [torch](acd_torch) - [tensorflow](acd_tensorflow) - [keras](acd_keras) 
   - jupy - [jupy](etc_jupy)
-  - flask - [hello](flask_hello) - [pytest](flask_pytest)
+  - flask - [hello](flask_hello) - [pytest](flask_pytest) - bootstrap - [datatable](flask_datatable)
   - airflow [flask_airflow](https://stackoverflow.com/questions/60055151/how-to-trigger-an-airflow-dag-run-from-within-a-python-script)
   - air-flow [af_setup](af_setup) - [af_pytest](af_pytest) - [af_flask](af_flask) - 
   - vncserver
