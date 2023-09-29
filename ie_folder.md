@@ -66,10 +66,7 @@ class ExtractFromFolder:
     def char_pos_match(self, text):
         """
         This function extract text that contains any of the keywords in keyword_list:
-        'hour', 'fee', 'cost', 'thousand', 'million', 'billion',
-        'trillion', 'percent', 'dollar', r'\\$', r'\\%',
-        'research', 'paper', 'economic analysis', 'cost-benefit'
-
+        
         :param text: str: input text
         :return: str: text containing keyword and has 80 characters on each side of the keyword
         """
