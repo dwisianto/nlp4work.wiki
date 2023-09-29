@@ -7,6 +7,7 @@
 - wsd - [survey](wsd_survey) - [eval](wsd_eval_framework) - [eval_xl](wsd_eval_framework_xl) - [pywsd](wsd_pywsd) - [bert](wsd_bert) - [lmms](wsd_lmms)
 - nltk - [nltk_tag](nltk_tag) [nltk_chunker](nltk_chunker) - [ner_survey](ner_survey2) 
 - ner - [ner_survey](ner_survey)
+- ie  - [ie_folder](ie_folder)
 - etc 
   - [vsc](etc_vsc) - [settings](etc_vsc_settings)
   - [git](etc_git) - [routines](etc_git_routines)
