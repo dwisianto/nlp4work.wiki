@@ -10,13 +10,7 @@ char_pos = 80
 # keyword matching
 # KEYWORD_SPAN_LENGTH = 100
 
-# keyword_list = ['hour', 'fee', 'cost', 'thousand', 'million', 'billion',
-#                 'trillion', 'percent', 'dollar', r'\\$', r'\\%',
-#                 'research', 'paper', 'economic analysis', 'cost-benefit']
-# keyword_list = ['research', 'paper', 'economic analysis', 'cost-benefit']
-keyword_list = ["market failure", "information asymmetry",
-                "asymmetric information", "imperfect information"]
-
+keyword_list = ["word1", "word2"]
 keyword_pattern = re.compile("|".join(keyword_list), re.IGNORECASE)
 
 
