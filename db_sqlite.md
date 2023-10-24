@@ -1,5 +1,8 @@
 
 
+- https://kimsereylam.com/sqlite/2020/03/06/full-text-search-with-sqlite.html
+
+
 ```
 SELECT MAX(rowid) from comment_letter cl 
 ```
