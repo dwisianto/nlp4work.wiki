@@ -1,4 +1,8 @@
 - home - [home](Home) - [trends](home_trends) - [h23](home_h23)
+- ai  - [ai_prolog](ai_prolog) - [lisp](ai_lisp)
+- aws
+  - [rds](aws_rds)
+  - [rds](https://www.youtube.com/watch?v=J4krWr3CoUo)
 - data - [txt](data_txt) - [wsd](data_wsd)
 - database - [sqlite](db_sqlite)- [postgres](db_postgres)
 - ml  - [numpy](ml_numpy) - [scipy](ml_scipy) - [pandas](ml_pandas) - [sklearn](ml_sklearn)
@@ -18,6 +22,3 @@
   - airflow [flask_airflow](https://stackoverflow.com/questions/60055151/how-to-trigger-an-airflow-dag-run-from-within-a-python-script)
   - air-flow [af_setup](af_setup) - [af_pytest](af_pytest) - [af_flask](af_flask) - 
   - vncserver
-- aws
-  - [rds](aws_rds)
-  - [rds](https://www.youtube.com/watch?v=J4krWr3CoUo)
