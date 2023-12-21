@@ -4,7 +4,7 @@
 - https://swish.swi-prolog.org/
 - https://www.javatpoint.com/prolog
 - [LearnPrologNow](https://www.let.rug.nl/bos/lpn/lpnpage.php?pageid=online)
-- PowerOfProlog
+- [PowerOfProlog](https://www.metalevel.at/prolog)
 - SimplyLogic
 
 ## Python Interface
