@@ -3,7 +3,7 @@
 - https://www.swi-prolog.org/
 - https://swish.swi-prolog.org/
 - https://www.javatpoint.com/prolog
-- 
+- https://www.let.rug.nl/bos/lpn/lpnpage.php?pageid=online
 
 ## Python Interface
 
@@ -22,4 +22,9 @@ t:- write('Hello World').
 
 ```
 
+```
+
+### Knowledget Base
+
+```
 ```
